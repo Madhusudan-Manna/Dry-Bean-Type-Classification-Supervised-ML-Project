@@ -1,0 +1,14 @@
+Model,Train Accuracy,Test Accuracy,F1 Score,Overfitting
+SVM,0.94,0.9262,0.9261,N
+SVM Tuned,0.944,0.9254,0.9254,N
+Logistic Regression,0.9256,0.9236,0.9237,N
+Gradient Boosting,0.9576,0.9236,0.9236,Y
+RF Balanced,1.0,0.9221,0.9221,Y
+RF Tuned,1.0,0.9218,0.9217,Y
+Random Forest,1.0,0.9218,0.9217,Y
+Bagging,1.0,0.9181,0.9181,Y
+Extra Trees,1.0,0.917,0.917,Y
+KNN,0.9358,0.9163,0.9164,N
+Naive Bayes,0.8984,0.8997,0.8999,N
+Decision Tree,1.0,0.8917,0.8915,Y
+AdaBoost,0.8432,0.8322,0.8278,N
